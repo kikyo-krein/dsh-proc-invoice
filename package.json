@@ -1,0 +1,48 @@
+{
+  "name": "dsh-proc-invoice",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.js",
+  "displayName": "采购发票管家（电商订单·发票·查验）",
+  "description": "行业采购通用插件：电商订单抓取、电子发票下载、批量申请开票、开票跟踪台账、历史订单比价（买贵/可价保）、国家税务总局发票查验、台账与月度汇编。",
+  "icon": "./icon.png",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "invoice",
+    "procurement",
+    "发票",
+    "采购",
+    "查验",
+    "开票跟踪",
+    "比价",
+    "价保"
+  ],
+  "files": [
+    "index.js",
+    "lib",
+    "icon.png",
+    "cordis.patch.yml",
+    "dsh-plugin.json",
+    "README.md",
+    "MARKET.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kikyo-krein/dsh-proc-invoice.git"
+  },
+  "homepage": "https://github.com/kikyo-krein/dsh-proc-invoice#readme",
+  "bugs": {
+    "url": "https://github.com/kikyo-krein/dsh-proc-invoice/issues"
+  }
+}
